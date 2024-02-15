@@ -4,7 +4,7 @@ Welcome to the mirador-annotation-editor wiki!
 
 ## Customize Mirador theme
 
-You can customize mirador theme by passing an object 'theme' into ./demo/src/index.js in `const config = {}`
+You can customize Mirador theme by passing an object 'theme' into ./demo/src/index.js in `const config = {}`
 ```
   themes: {
     light: {
@@ -19,4 +19,4 @@ You can customize mirador theme by passing an object 'theme' into ./demo/src/ind
   }
   }
 ```
-in this exemple I override only 'light' theme and change main primary color and spacing.
+in this example I override only 'light' theme and change main primary color and spacing.
