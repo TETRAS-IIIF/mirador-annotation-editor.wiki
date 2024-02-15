@@ -19,3 +19,4 @@ You can customize mirador theme by passing an object 'theme' into ./demo/src/ind
   }
   }
 ```
+in this exemple I override only 'light' theme and change main primary color and spacing.
