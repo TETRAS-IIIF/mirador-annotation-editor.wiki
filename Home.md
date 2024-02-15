@@ -5,15 +5,17 @@ Welcome to the mirador-annotation-editor wiki!
 ## Customize Mirador theme
 
 You can customize mirador theme by passing an object 'theme' into ./demo/src/index.js in `const config = {}`
-
-`  themes: {`
-    `light: {`
-      `palette : {`
-        `type: 'light',`
-        `primary:{`
-          `main:'#506257'`
-        `}`
-      `},`
-      `spacing:[0,4,8,12,16,20],`
-    `}`
-  `}`
+```
+  themes: {
+    light: {
+      palette : {
+        type: 'light',
+        primary:{
+          main:'#506257'
+        }
+      },
+      spacing:[0,4,8,12,16,20],
+    }
+  }
+  }
+```
