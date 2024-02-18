@@ -51,7 +51,8 @@ We emphasis that the item:
 * respects the global temporal target 
 * sets its own spatial target, covering the all canvas
 * has `"motivation":"painting"` so it is displayed in overlay but NOT in the annotation panel on the left. 
-* the body:
-    * has `"type":"Image"` so Mirador displays the image
-    * has an `"id"` with a URM pointing to an image or a data URL containing an image
-    * has no `"value"`
+* has `"drawingState"` containing the json export of the Konvas shapes so they can be loaded again when editing the overlay afterwards
+* has a body with:
+    * `"type":"Image"` so Mirador displays the image
+    * an `"id"` with a URL pointing to or a data URL containing the overlay image
+    * no `"value"`
