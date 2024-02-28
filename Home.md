@@ -48,6 +48,23 @@ Note : the `SvgSelector` is not working in the following
 "type":"AnnotationPage"}
 ```
 
+@Anthony, Is the SvgSelector even supported by our Mirador for video content ?
+
+If not we should restrict to rectangles at first with annotations of the form :+1: 
+
+
+```
+{"id":"https://preview.iiif.io/cookbook/master/recipe/0003-mvm-video/canvas",
+"items":[
+	{"body":{"type":"TextualBody","value":"<p>Text (<code>motivation:commenting, type:TextualBody</code>)</p>"},
+	"id":"9388bacb-77c9-4b49-826f-3edcf6e98ebd",
+	"motivation":"commenting",
+	"target":"https://preview.iiif.io/cookbook/master/recipe/0003-mvm-video/canvas#xywh=0,0,300,300&t=10,50",	
+	"type":"Annotation"}],
+"type":"AnnotationPage"}
+```
+ 
+
 ## Tag (`motivation:tagging, type:textualBody`)
 
 ## Image (`motivation:commenting, type:Image`)
