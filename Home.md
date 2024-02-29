@@ -1,5 +1,6 @@
 Welcome to the mirador-annotation-editor (MAE) wiki!
 
+
 # User Interface and Design
 
 ## Customize Mirador theme
@@ -25,7 +26,9 @@ in this example I override only 'light' theme and change main primary color and 
 
 The MAE plugin produces annotation items that targets the canvas currently opened in Mirador.
 
-When adding an annotation, several annotation templates are presented to the user : 
+When adding an annotation, several annotation templates are presented to the user.
+
+A test manifest gathering all annotation templates is available here: https://files.tetras-libre.fr/dev/Clock/manifestWithAnnotationTemplates_MAE.json
 
 ## Text (`motivation:commenting, type:textualBody`)
 
