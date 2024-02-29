@@ -60,7 +60,7 @@ If not we should restrict to rectangles at first with annotations of the form:
 	"target":"https://preview.iiif.io/cookbook/master/recipe/0003-mvm-video/canvas#xywh=0,0,300,300&t=10,50",	
 	"type":"Annotation"
 }
-```"type":"AnnotationPage"}
+```
  
 ## Tag (`motivation:tagging, type:textualBody`)
 
